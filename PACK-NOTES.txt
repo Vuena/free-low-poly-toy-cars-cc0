@@ -40,4 +40,4 @@ HONEST NOTES
   - FBX: Blender's FBX exporter puts the base palette into the emission slot, so emission is switched off in the FBX files.
   - Models were made procedurally by our own code with AI-assisted tooling, then exported to GLB and converted to FBX with Blender.
   - Validated with the Khronos glTF-Validator: 0 errors, 0 warnings on all 150 GLB files. Not tested in every FBX importer.
-Support: hello@popyca.com
+Support: leave a comment on the itch page you got this from (https://vuena.itch.io)
